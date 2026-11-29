@@ -23,5 +23,16 @@
     "node": ">=24.0.0",
     "pnpm": ">=10.0.0"
   },
-  "packageManager": "pnpm@10.32.1"
+  "packageManager": "pnpm@10.32.1",
+  "pnpm": {
+    "overrides": {
+      "dompurify": "3.4.17",
+      "katex": "0.18.2",
+      "sharp": "0.35.5",
+      "undici": "7.30.1",
+      "hono": "4.13.18",
+      "markdown-it": "15.0.3",
+      "yaml": "2.8.3"
+    }
+  }
 }
