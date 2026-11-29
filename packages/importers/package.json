@@ -16,6 +16,6 @@
     "@earendil-works/inkling-core": "workspace:*",
     "@earendil-works/inkling-renderer": "workspace:*",
     "effect": "3.22.1",
-    "yaml": "2.8.2"
+    "yaml": "2.8.3"
   }
 }

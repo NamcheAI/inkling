@@ -8,3 +8,10 @@ packages:
 publicHoistPattern:
   - "@types/react"
   - "@types/react-dom"
+
+overrides:
+  dompurify: 3.4.17
+  katex: 0.18.2
+  sharp: 0.35.5
+  tinypool: 2.1.2
+  undici: 7.30.1

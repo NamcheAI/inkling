@@ -23,13 +23,13 @@
     "@earendil-works/inkling-protocol": "workspace:*",
     "@earendil-works/inkling-renderer": "workspace:*",
     "effect": "3.22.1",
-    "hono": "4.13.0"
+    "hono": "4.13.18"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20260804.1",
     "@types/ws": "8.18.1",
     "wrangler": "4.118.0",
-    "ws": "8.18.3",
+    "ws": "8.21.0",
     "yjs": "13.6.32"
   }
 }
