@@ -26,13 +26,14 @@
   "packageManager": "pnpm@10.32.1",
   "pnpm": {
     "overrides": {
-      "dompurify": "3.4.17",
+      "dompurify": "3.5.1",
       "katex": "0.18.2",
       "sharp": "0.35.5",
       "undici": "7.30.1",
       "hono": "4.13.18",
       "markdown-it": "15.0.3",
-      "yaml": "2.8.3"
+      "yaml": "2.8.3",
+      "ws": "8.23.2"
     }
   }
 }
