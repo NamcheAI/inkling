@@ -10,7 +10,8 @@ publicHoistPattern:
   - "@types/react-dom"
 
 overrides:
-  dompurify: 3.4.17
+  dompurify: 3.5.1
+  ws: 8.23.2
   katex: 0.18.2
   sharp: 0.35.5
   tinypool: 2.1.2
